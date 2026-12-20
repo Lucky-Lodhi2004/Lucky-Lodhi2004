@@ -50,5 +50,5 @@
 <h3>⚡️ Where to find me :</h3>
 <p>
   <a target="_blank" href="https://x.com/luckyzz_here" style="display: inline-block;"><img src="https://img.shields.io/badge/twitter-x?style=for-the-badge&logo=x&logoColor=white&color=%230f1419" alt="twitter" /></a>
-  <a target="_blank" href="www.linkedin.com/in/lucky-s-lodhi-923228327" style="display: inline-block;"><img src="https://img.shields.io/badge/linkedin-logo?style=for-the-badge&logo=linkedin&logoColor=white&color=%230a77b6" alt="linkedin" /></a>
+  <a target="_blank" href="https://www.linkedin.com/in/lucky-s-lodhi-923228327" style="display: inline-block;"><img src="https://img.shields.io/badge/linkedin-logo?style=for-the-badge&logo=linkedin&logoColor=white&color=%230a77b6" alt="linkedin" /></a>
 </p>
